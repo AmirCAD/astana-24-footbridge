@@ -1,0 +1,4 @@
+* text=auto
+*.dxf -text
+*.xlsx binary
+*.png binary

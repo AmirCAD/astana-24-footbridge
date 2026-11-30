@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+calcs/*.json
+calcs/*.svg
+*.blend
+*.blend1
